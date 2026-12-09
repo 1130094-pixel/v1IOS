@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AQUOS R9 Home Indicator</string>
+    <string name="status_started_live">目前狀態：已啟動（即時背景自適應）</string>
+    <string name="status_started_fallback">目前狀態：已啟動（標準半透明模式）</string>
+    <string name="status_stopped">目前狀態：未啟動</string>
+    <string name="btn_start">啟動</string>
+    <string name="btn_stop">關閉</string>
+
+    <string name="msg_grant_overlay_hint">請允許「顯示在其他應用程式上層」權限</string>
+    <string name="msg_permission_needed">尚未授權懸浮視窗權限</string>
+    <string name="msg_fallback_mode_hint">未授權即時背景取色，已切換為標準半透明模式</string>
+
+    <string name="notification_channel_name">Home Indicator 常駐服務</string>
+    <string name="notification_title">iOS Home Indicator 待機中</string>
+    <string name="notification_text">橫向螢幕時自動顯示</string>
+    <string name="notification_text_live">橫向螢幕時依背景即時調整透明度</string>
+</resources>
